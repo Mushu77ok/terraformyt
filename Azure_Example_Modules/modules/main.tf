@@ -102,3 +102,11 @@ resource "azurerm_windows_virtual_machine" "main" {
     caching              = "ReadWrite"
   }
 }
+
+#test: create resource group
+resource "azurerm_resource_group" "rg-2" {
+  name     = "${var.rgname}"
+    location = "${var.location}"
+  
+}
+
